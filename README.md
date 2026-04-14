@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="UiPath Solution Architect Skill" width="100%" />
+</p>
+
 # UiPath Solution Architect Skill
 
 > **ULTRA-ARCHITECT-Ω** — The most advanced, enterprise-grade UiPath Solution Architect AI ever built.  
